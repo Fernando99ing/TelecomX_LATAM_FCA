@@ -53,5 +53,5 @@ Basado en los datos, se proponen las siguientes acciones:
 ---
 
 ## ✒️ Autor
-* **Fernando Contreras Albarrá,** - [GitHub](https://github.com/Fernando99ing)
+* **Fernando Contreras Albarrán,** - [GitHub](https://github.com/Fernando99ing)
 * Proyecto desarrollado como parte del desafío de análisis de datos con Python y Pandas.
